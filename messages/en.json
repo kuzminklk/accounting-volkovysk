@@ -1,0 +1,582 @@
+{
+	"seo": {
+		"siteTitle": "Accounting Services in Volkovysk",
+		"homeTitle": "Accounting Services in Volkovysk — Bookkeeping, Tax & Payroll for Belarus",
+		"homeDescription": "Full-cycle bookkeeping, Belarusian tax reporting, VAT e-invoicing, payroll & FSZN compliance, and ledger restoration for LLCs and sole proprietors in Volkovysk, Grodno Region.",
+		"servicesTitle": "Accounting & Tax Services",
+		"servicesDescription": "Complete accounting services in Volkovysk: full-cycle LLC/UE bookkeeping, sole proprietor ledgers, VAT & e-invoices, payroll & FSZN reporting, restoration audits, and company launch.",
+		"pricingTitle": "Pricing & BYN Fee Calculator",
+		"pricingDescription": "Transparent monthly accounting plans in BYN plus an interactive cost estimator for sole proprietors, simplified tax (USN), general tax (OSN), and zero reporting.",
+		"calendarTitle": "Belarus Tax & Reporting Calendar",
+		"calendarDescription": "Key statutory filing and payment dates across Belarus tax inspectorate (IMNS), FSZN social security, VAT e-invoices, Belgosstrakh, and Belstat.",
+		"aboutTitle": "About the Practice & Standards",
+		"aboutDescription": "How our Volkovysk accounting practice works: contractual liability, 1C and electronic filing stack, strict confidentiality, and clear business communication.",
+		"contactsTitle": "Contacts & Consultation Brief",
+		"contactsDescription": "Reach the Volkovysk accounting office: location details, office hours, and a client-side consultation brief builder.",
+		"privacyTitle": "Privacy & Data Policy",
+		"privacyDescription": "Zero cookies, zero tracking scripts, and zero server storage — all calculator and brief inputs stay on your device."
+	},
+	"common": {
+		"brand": "Accounting Services",
+		"brandLine1": "ACCOUNTING",
+		"brandLine2": "SERVICES",
+		"brandCity": "Volkovysk · Belarus",
+		"ctaConsult": "Book Consultation",
+		"ctaCalculate": "Estimate Cost",
+		"ctaAllServices": "All Services",
+		"ctaOpenCalendar": "Tax Calendar",
+		"fromPrefix": "from",
+		"perMonth": "/ mo",
+		"oneTime": "one-time",
+		"openGoogleMaps": "Open in Google Maps",
+		"openYandexMaps": "Open in Yandex Maps",
+		"toDarkTheme": "Switch to dark theme",
+		"toLightTheme": "Switch to light theme",
+		"demoBadge": "Concept · Client-Handoff Ready",
+		"demoNotice": "Placeholder phone, email, address, and TIN/UNP details are displayed for demonstration — all business details swap cleanly in one configuration file before launch."
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"mainNav": "Primary navigation",
+		"localeSwitcher": "Language selector",
+		"openMenu": "Open navigation menu",
+		"closeMenu": "Close navigation menu",
+		"externalLink": "opens in a new tab",
+		"copied": "Consultation brief copied to clipboard"
+	},
+	"nav": {
+		"home": "Home",
+		"services": "Services",
+		"pricing": "Pricing",
+		"calendar": "Calendar",
+		"about": "About",
+		"contacts": "Contacts",
+		"privacy": "Privacy"
+	},
+	"home": {
+		"hero": {
+			"kicker": "Outsourced Accounting · Volkovysk & Grodno Region",
+			"lead": "A solid backbone for local business: we handle primary bookkeeping, tax returns, payroll, HR records, and tax inspectorate inquiries — accurately, on schedule, and backed by contract.",
+			"primaryCta": "Estimate Monthly Fee",
+			"secondaryCta": "Request Free Review",
+			"plateEyebrow": "VOLKOVYSK · 53°09′N 24°27′E",
+			"plateSub": "BOOKKEEPING · TAX · PAYROLL · REPORTING",
+			"ledgerHeader": "PRACTICE SPEC · BELARUS",
+			"ledgerRows": [
+				{"label": "Tax Regimes Covered", "value": "OSN · USN · Sole Prop · EAEU"},
+				{"label": "Digital Filing Stack", "value": "1C:8 · E-Filing · vat.gov.by · FSZN"},
+				{"label": "Accountability", "value": "Contractual Financial Liability"},
+				{"label": "Engagement Mode", "value": "Volkovysk Office + Remote"}
+			],
+			"statusLive": "Accepting inquiries · Mon–Fri 09:00–18:00"
+		},
+		"ticker": [
+			"FULL-CYCLE BOOKKEEPING",
+			"OSN & USN TAX",
+			"SOLE PROPRIETORS",
+			"VAT & E-INVOICES",
+			"PAYROLL & FSZN",
+			"BELGOSSTRAKH",
+			"LEDGER RESTORATION",
+			"1C:ACCOUNTING 8",
+			"EAEU TRADE",
+			"VOLKOVYSK"
+		],
+		"pillars": {
+			"kicker": "Precision & Discipline",
+			"title": "Clean books, zero missed deadlines",
+			"items": [
+				{
+					"metric": "0 BYN",
+					"label": "Late-filing penalties",
+					"text": "Two-step internal review of every declaration and payment order well ahead of statutory cutoffs."
+				},
+				{
+					"metric": "100%",
+					"label": "Contractual liability",
+					"text": "Responsibility and error-compensation terms are written explicitly into your service agreement."
+				},
+				{
+					"metric": "1C + ED",
+					"label": "End-to-end digital filing",
+					"text": "Digital signatures, client-bank feeds, VAT e-invoicing portal, FSZN, and electronic tax declarations."
+				},
+				{
+					"metric": "24 h",
+					"label": "Responsive turnaround",
+					"text": "Direct answers to directors, banks, and counterparties in plain business language."
+				}
+			]
+		},
+		"services": {
+			"kicker": "Core Practice Areas",
+			"title": "Full-cycle accounting support",
+			"subtitle": "Step in at any stage — from choosing the right tax regime before registration to restoring multi-year historical ledgers.",
+			"viewAll": "Explore full services catalog"
+		},
+		"process": {
+			"kicker": "Operating Rhythm",
+			"title": "Four disciplined steps from first call to balanced books",
+			"steps": [
+				{
+					"num": "01",
+					"title": "Express Diagnostic",
+					"text": "We review your current 1C database, tax regime, primary documents, and hidden compliance gaps before onboarding."
+				},
+				{
+					"num": "02",
+					"title": "Contract & Secure Access",
+					"text": "We lock a transparent BYN fee, set up secure document exchange, and map out your filing calendar."
+				},
+				{
+					"num": "03",
+					"title": "Monthly Bookkeeping Cycle",
+					"text": "We process waybills, service acts, bank feeds, and payroll, reconcile receivables, and forecast tax bills early."
+				},
+				{
+					"num": "04",
+					"title": "Filing & Audit Defense",
+					"text": "We submit timely filings to IMNS, FSZN, Belgosstrakh, and Belstat, and handle desk-audit explanations."
+				}
+			]
+		},
+		"sectors": {
+			"kicker": "Regional Industry Focus",
+			"title": "Built around Volkovysk District's real economy",
+			"items": [
+				{
+					"code": "A1",
+					"title": "Retail & Wholesale Trade",
+					"text": "Cash-register compliance, TTN/TN waybills, inventory tracking, returns, card acquiring, and marketplaces."
+				},
+				{
+					"code": "B2",
+					"title": "Transport & Logistics",
+					"text": "Trip sheets, fuel write-off norms, driver allowances, cross-border freight, and 0% VAT documentation."
+				},
+				{
+					"code": "C3",
+					"title": "Services, Dining & Workshops",
+					"text": "Service completion acts, unit-cost calculation, shift payroll, and seasonal volume swings."
+				},
+				{
+					"code": "D4",
+					"title": "Manufacturing, Construction & Farms",
+					"text": "Raw materials accounting, fixed assets, depreciation, subcontracting, and agricultural enterprise reporting."
+				}
+			]
+		},
+		"faq": {
+			"kicker": "Key Questions",
+			"title": "Straight answers for business owners",
+			"items": [
+				{
+					"q": "Who bears financial responsibility for reporting mistakes?",
+					"a": "Liability is formalized directly in our accounting services agreement. If a fine or late fee occurs due to our error after documents were provided on time, we cover it at our own expense."
+				},
+				{
+					"q": "Can we switch our accounting mid-year or mid-quarter?",
+					"a": "Yes. We take over your database via a signed handover act, reconcile balances with the tax inspectorate (IMNS), FSZN, and key counterparties, lock opening balances, and keep operations running seamlessly."
+				},
+				{
+					"q": "Do we have to bring paper documents to the office every week?",
+					"a": "Not necessarily. You can drop off originals in Volkovysk weekly or monthly, or send scans and digital registries — we adapt to hybrid or fully remote workflows."
+				},
+				{
+					"q": "How is the monthly retainer calculated, and can it spike unexpectedly?",
+					"a": "Pricing is tied to your tax regime, employee headcount, and monthly primary document volume. The fee is fixed in the contract and only adjusted by mutual agreement if transaction volumes grow materially."
+				},
+				{
+					"q": "Do you support us during IMNS or FSZN desk inquiries?",
+					"a": "Yes. We draft written explanations, assemble supporting ledgers and primary source records, verify tax account cards, and guide the director through every inquiry stage."
+				},
+				{
+					"q": "What if our company is temporarily dormant with zero turnover?",
+					"a": "Our Zero Reporting plan keeps every statutory filing calendar covered and submits nil returns on time so your bank accounts remain active and penalty-free."
+				}
+			]
+		},
+		"cta": {
+			"kicker": "First review is free",
+			"title": "Ready for rock-solid accounting?",
+			"text": "Book a 20-minute diagnostic of your tax regime and bookkeeping workflow — we'll outline lawful optimizations and give you an exact BYN quote.",
+			"primary": "Go to Contacts",
+			"secondary": "Open Calculator"
+		}
+	},
+	"servicesData": {
+		"categories": {
+			"all": "All Areas",
+			"bookkeeping": "Bookkeeping",
+			"taxes": "Tax & VAT",
+			"payroll": "Payroll & HR",
+			"audit": "Audit & Launch"
+		},
+		"items": {
+			"full-bookkeeping": {
+				"title": "Full-Cycle Bookkeeping",
+				"summary": "A complete alternative to an in-house chief accountant for LLCs and unitary enterprises under OSN or USN.",
+				"deliverables": [
+					"Processing all primary documents (TTN/TN waybills, acts, expense reports)",
+					"Maintaining 1C:Accounting 8 ledgers and daily bank statements",
+					"Payables/receivables tracking and counterparty reconciliation acts",
+					"Quarterly financial statements and annual statutory balance sheets"
+				]
+			},
+			"ip-support": {
+				"title": "Sole Proprietor (IP) Support",
+				"summary": "Structured bookkeeping for individual entrepreneurs without unnecessary red tape.",
+				"deliverables": [
+					"Maintaining the Book of Income and Expenses (KUDiR)",
+					"Personal income tax calculation with documented deductible expenses",
+					"Quarterly tax return preparation and submission to IMNS",
+					"Annual FSZN contribution calculation and PU-3 filing"
+				]
+			},
+			"tax-reporting": {
+				"title": "Tax Accounting, VAT & E-Invoices",
+				"summary": "Accurate tax calculations and punctual electronic filings across every Belarusian portal.",
+				"deliverables": [
+					"Issuing, verifying, and signing VAT e-invoices on vat.gov.by (ESChF)",
+					"Filing VAT, simplified tax (USN), corporate profit, and property returns",
+					"Advance notice of exact tax amounts and treasury payment details",
+					"Written responses to IMNS desk audits and reconciliation inquiries"
+				]
+			},
+			"payroll-hr": {
+				"title": "Payroll, HR & FSZN Compliance",
+				"summary": "End-to-end employee compensation, social contributions, and personalized social records.",
+				"deliverables": [
+					"Monthly salaries, vacation pay, sick leave, and final settlements",
+					"Income tax withholding, FSZN, and Belgosstrakh insurance calculations",
+					"Filing PU-1, PU-2, PU-3, quarterly 4-fond, and annual Belgosstrakh forms",
+					"Employment contracts, HR orders, and staffing schedules"
+				]
+			},
+			"restoration-audit": {
+				"title": "Ledger Restoration & Express Audit",
+				"summary": "Rebuilding neglected historical books and closing compliance exposure from prior periods.",
+				"deliverables": [
+					"Full review of 1C records, source documents, and filed returns",
+					"Identifying tax overpayments, shortfalls, and calculation errors",
+					"Reconstructing missing registers and filing amended tax declarations",
+					"Written owner report with a prioritized remediation roadmap"
+				]
+			},
+			"launch-ved": {
+				"title": "Business Launch, EAEU Trade & 1C Setup",
+				"summary": "Clean company launch, cross-border EAEU import/export compliance, and tailored 1C architecture.",
+				"deliverables": [
+					"Choosing optimal entity structure (IP, UE, LLC) and tax regime",
+					"Drafting accounting policy and configuring 1C chart of accounts",
+					"EAEU import/export accounting, import statements, and indirect VAT",
+					"Statistical declarations and currency-control compliance"
+				]
+			}
+		}
+	},
+	"servicesPage": {
+		"kicker": "Services Directory",
+		"title": "Accounting built to hold the line",
+		"lead": "Pick an individual discipline or combine modules into a custom monthly retainer tailored to your company. Strict compliance with Republic of Belarus legislation.",
+		"filterLabel": "Filter services by category",
+		"includedTitle": "What is included",
+		"orderBtn": "Discuss Scope",
+		"stackKicker": "Operational Stack",
+		"stackTitle": "Daily Compliance Systems",
+		"stackItems": [
+			{
+				"name": "1C:Accounting 8",
+				"desc": "Up-to-date Belarus chart of accounts with regular encrypted backups"
+			},
+			{
+				"name": "Electronic Declaration (ED)",
+				"desc": "Direct tax return submission and IMNS account reconciliations"
+			},
+			{
+				"name": "VAT E-Invoice Portal (vat.gov.by)",
+				"desc": "Daily tracking and signing of inbound and outbound VAT e-invoices"
+			},
+			{
+				"name": "FSZN & Belgosstrakh Portals",
+				"desc": "Timely PU-1/PU-2/PU-3, 4-fond, and workplace insurance filings"
+			}
+		]
+	},
+	"pricingPage": {
+		"kicker": "Transparent Retainers",
+		"title": "Clear BYN pricing with zero hidden fees",
+		"lead": "Indicative monthly plans tailored to Volkovysk and Grodno Region businesses. Calculate your tailored monthly estimate immediately below.",
+		"popularBadge": "Most Popular",
+		"plans": [
+			{
+				"id": "zero",
+				"name": "Zero Reporting",
+				"price": "from 110 BYN",
+				"period": "/ mo",
+				"desc": "For dormant or pre-revenue entities and sole proprietors keeping full compliance.",
+				"features": [
+					"Complete monitoring of statutory deadlines",
+					"Nil tax declarations filed with IMNS",
+					"Required FSZN & Belgosstrakh filings",
+					"Regulatory change alerts"
+				]
+			},
+			{
+				"id": "ip",
+				"name": "Sole Proprietor",
+				"price": "from 170 BYN",
+				"period": "/ mo",
+				"desc": "For individual entrepreneurs in retail, local services, and transport.",
+				"features": [
+					"KUDiR ledger and primary document bookkeeping",
+					"Income tax calculations & quarterly IMNS returns",
+					"Annual FSZN contributions & PU-3 reporting",
+					"Ongoing guidance on contracts and payments"
+				]
+			},
+			{
+				"id": "usn",
+				"name": "LLC / UE on USN",
+				"price": "from 340 BYN",
+				"period": "/ mo",
+				"popular": true,
+				"desc": "Full accounting and payroll coverage for small companies on simplified taxation.",
+				"features": [
+					"Full 1C:Accounting 8 bookkeeping & bank feeds",
+					"USN, FSZN, Belgosstrakh & Belstat filings",
+					"Payroll processing and core HR records",
+					"Counterparty reconciliations & IMNS replies"
+				]
+			},
+			{
+				"id": "osn",
+				"name": "LLC on OSN & Trade",
+				"price": "from 490 BYN",
+				"period": "/ mo",
+				"desc": "For VAT-registered companies, manufacturing, complex inventory, or EAEU trade.",
+				"features": [
+					"Full general-regime taxes: VAT, profit, property",
+					"Daily VAT e-invoice (vat.gov.by) management",
+					"EAEU import/export, FX, and customs accounting",
+					"Executive balance summaries & cash tax forecasts"
+				]
+			}
+		],
+		"planCta": "Select Plan",
+		"guaranteesKicker": "Always Included",
+		"guaranteesTitle": "Built into every contract",
+		"guarantees": [
+			"Fixed BYN monthly rate locked for the agreed service period",
+			"Dedicated lead accountant backed by a reserve specialist during leave",
+			"Advance tax payment summaries 5 business days before due dates",
+			"Full ownership and clean export of your 1C database at any time"
+		]
+	},
+	"calculator": {
+		"kicker": "Interactive Estimator",
+		"title": "Accounting Fee Calculator",
+		"subtitle": "Configure your company profile to see an indicative monthly BYN range and transfer the breakdown straight into your consultation brief.",
+		"entityLabel": "1. Business entity & tax regime",
+		"entities": {
+			"zero": "Zero Reporting",
+			"ip": "Sole Proprietor (IP)",
+			"usn": "LLC / UE (Simplified USN)",
+			"osn": "LLC / UE (General OSN)"
+		},
+		"docsLabel": "2. Monthly primary documents (waybills, acts, bank orders)",
+		"docs": {
+			"up20": "Up to 20",
+			"21to60": "21–60",
+			"61to150": "61–150",
+			"150plus": "150+"
+		},
+		"employeesLabel": "3. Employees on payroll",
+		"employeesUnit": "staff",
+		"addonsLabel": "4. Additional modules",
+		"addons": {
+			"vat": "VAT & E-Invoice Portal (ESChF)",
+			"ved": "EAEU Foreign Trade / Import-Export",
+			"hr": "Full HR Administration",
+			"restoration": "Historical Ledger Restoration (one-time)"
+		},
+		"resultLabel": "Estimated Budget",
+		"monthlyEstimate": "Monthly Retainer",
+		"oneTimeEstimate": "One-Time Restoration",
+		"breakdownBase": "Base bookkeeping tier",
+		"breakdownDocs": "Document volume",
+		"breakdownStaff": "Payroll & FSZN ({count} staff)",
+		"breakdownAddons": "Additional modules (VAT / EAEU / HR)",
+		"zeroNote": "Zero reporting uses a flat base retainer independent of turnover or staffing.",
+		"disclaimer": "Estimates are indicative and finalized after a free 20-minute diagnostic of your books.",
+		"transferCta": "Send Estimate to Brief"
+	},
+	"calendarPage": {
+		"kicker": "Belarus Tax Discipline",
+		"title": "Key Reporting & Payment Deadlines",
+		"lead": "Reference calendar of recurring statutory dates for Belarusian sole proprietors and companies. Whenever a deadline falls on a weekend or public holiday, it shifts to the next business day.",
+		"filterLabel": "Filter calendar by tax regime",
+		"filters": {
+			"all": "All Deadlines",
+			"ip": "Sole Prop (IP)",
+			"usn": "LLC / USN",
+			"osn": "LLC / OSN",
+			"payroll": "Payroll & FSZN"
+		},
+		"cadences": {
+			"monthly": "Monthly",
+			"quarterly": "Quarterly",
+			"annual": "Annual",
+			"event": "Event-driven"
+		},
+		"authorities": {
+			"IMNS": "IMNS Tax",
+			"FSZN": "FSZN",
+			"ESCHF": "vat.gov.by",
+			"BGS": "Belgosstrakh",
+			"BELSTAT": "Belstat"
+		},
+		"items": {
+			"pu2-hiring": {
+				"title": "Form PU-2 on Hiring & Termination",
+				"desc": "Submit within 5 calendar days of hiring, on the day of dismissal, or quarterly for internal role transfers."
+			},
+			"eschf-issue": {
+				"title": "VAT E-Invoices (ESChF) for Prior Month",
+				"desc": "Primary deadline to transmit electronic VAT invoices to vat.gov.by for the preceding month's shipments."
+			},
+			"belstat-reports": {
+				"title": "State Statistical Reports (Belstat)",
+				"desc": "Submission of mandatory Belstat forms (12-t, 1-mp, 4-f, etc.) based on your entity's official respondent roster."
+			},
+			"vat-profit-usn-decl": {
+				"title": "Core Tax Declarations (USN, VAT, Profit, IP)",
+				"desc": "Filing tax returns with IMNS no later than the 20th day of the month following the reporting quarter or month."
+			},
+			"fszn-4fond": {
+				"title": "Quarterly 4-fond & FSZN Filings",
+				"desc": "Submitting quarterly 4-fond reports and personalized PU-3 records by the 20th of the month after quarter-end."
+			},
+			"eaeu-import-vat": {
+				"title": "Indirect VAT on EAEU Imports",
+				"desc": "Filing the import statement, Part II VAT return, and paying indirect import VAT by the 20th of the following month."
+			},
+			"tax-payment": {
+				"title": "Statutory Tax Payments",
+				"desc": "Remitting simplified tax (USN), VAT, corporate profit tax, and IP income tax no later than the 22nd after period close."
+			},
+			"bgs-annual": {
+				"title": "Annual Belgosstrakh Insurance Report",
+				"desc": "Submitting the compulsory occupational accident insurance report by January 25."
+			},
+			"ip-fszn-annual": {
+				"title": "Sole Proprietor Annual FSZN Settlement",
+				"desc": "Paying mandatory annual FSZN social contributions for the prior year (by March 1) and filing PU-3 (by March 31)."
+			},
+			"annual-balance": {
+				"title": "Annual Financial Statements",
+				"desc": "Approving and submitting the annual balance sheet, P&L statement, and notes to IMNS by March 31."
+			}
+		},
+		"noteTitle": "Important Note",
+		"noteText": "This calendar serves as a general reference. Exact obligations depend on your tax regime, industry classification, and Belstat sampling lists — every retainer client receives an individualized compliance schedule."
+	},
+	"aboutPage": {
+		"kicker": "About the Practice",
+		"title": "Solid discipline behind every figure",
+		"lead": "We run business accounting in Volkovysk without bureaucratic jargon or surprise tax letters — serving as a reliable financial back office for local entrepreneurs and growing enterprises.",
+		"storyTitle": "Why businesses move to structured outsourcing",
+		"storyP1": "Hiring an in-house accountant means desk overhead, 1C licensing, legal reference subscriptions, payroll taxes, and single-point-of-failure risk during filing season. An outsourced practice covers the entire stack under one clear contract.",
+		"storyP2": "We serve sole proprietors and companies across Volkovysk, Volkovysk District, and Grodno Region — meeting in person for document handoffs and reviews or operating 100% remotely.",
+		"principlesKicker": "Four Principles",
+		"principlesTitle": "What our reputation stands on",
+		"principles": [
+			{
+				"num": "01",
+				"title": "Uncompromising Punctuality",
+				"text": "Every return and payment order is prepared ahead of schedule so leadership always has clarity and cash-flow runway."
+			},
+			{
+				"num": "02",
+				"title": "Lawful Optimization",
+				"text": "We apply every deduction, allowance, and regime permitted by the Belarus Tax Code — never grey schemes."
+			},
+			{
+				"num": "03",
+				"title": "Strict Confidentiality",
+				"text": "Commercial secrecy is enforced by contract with tightly scoped access to 1C databases and bank feeds."
+			},
+			{
+				"num": "04",
+				"title": "Business Language, Not Jargon",
+				"text": "We translate tax impact into plain operational terms: what to do, which documents to collect, and what it costs."
+			}
+		],
+		"handoffTitle": "Ready for local office deployment",
+		"handoffText": "This platform was crafted by Digital Belarus around the vivid yellow-and-black signboard identity of Volkovysk's accounting office. Contact details, rates, and legal identifiers live in one structured configuration file for instant client handoff."
+	},
+	"contactsPage": {
+		"kicker": "Reach the Office",
+		"title": "Let's review your accounting",
+		"lead": "Call, message, or compose a structured inquiry in under a minute — the brief is built entirely in your browser and never stored on a server.",
+		"officeCardTitle": "Volkovysk Office",
+		"addressLabel": "Address",
+		"hoursLabel": "Office Hours",
+		"phoneLabel": "Phone",
+		"emailLabel": "Email",
+		"unpLabel": "Legal ID",
+		"coordsLabel": "Coordinates",
+		"briefTitle": "Consultation Brief Builder",
+		"briefSubtitle": "Select your business structure and goal — we'll format a ready-to-send summary for Telegram, email, or clipboard.",
+		"fieldEntity": "Business structure",
+		"fieldService": "Primary need",
+		"fieldName": "Your name",
+		"fieldNamePlaceholder": "e.g. Alexey",
+		"fieldContact": "Phone or Telegram handle",
+		"fieldContactPlaceholder": "+375 (29) ...",
+		"fieldNotes": "Short context (optional)",
+		"fieldNotesPlaceholder": "Industry, team size, or urgent deadline...",
+		"estimateAttached": "Calculator estimate attached",
+		"clearEstimate": "Remove estimate",
+		"previewLabel": "Message preview",
+		"copyBtn": "Copy Brief",
+		"copiedBtn": "Copied",
+		"telegramBtn": "Open in Telegram",
+		"emailBtn": "Send via Email",
+		"privacyNote": "Your brief is assembled locally on your device. This website uses zero cookies and never saves form data on a server."
+	},
+	"privacyPage": {
+		"kicker": "Data & Privacy",
+		"title": "Privacy Policy",
+		"lead": "Minimal-data design by default: this website is statically prerendered and never tracks visitors.",
+		"sections": [
+			{
+				"title": "1. Zero Trackers & Zero Cookies",
+				"text": "This website does not load advertising pixels, third-party analytics scripts, or tracking cookies. Language selection lives strictly in the URL (/ru, /be, /en), and theme preference is saved solely in your browser's localStorage."
+			},
+			{
+				"title": "2. Client-Side Calculator & Brief Builder",
+				"text": "Both the BYN fee calculator and the consultation brief builder run entirely inside your browser. No entered data is transmitted to any backend database — you explicitly choose whether to copy the message or open Telegram/email."
+			},
+			{
+				"title": "3. Commercial Secrecy During Engagement",
+				"text": "All financial, payroll, and tax records shared under a signed accounting services contract are protected by contractual confidentiality clauses and Republic of Belarus personal data protection law."
+			}
+		]
+	},
+	"footer": {
+		"about": "Solid bookkeeping, tax compliance, and payroll accounting for LLCs, UEs, and sole proprietors in Volkovysk and Grodno Region. Order in every ledger, clarity for leadership.",
+		"navLabel": "Navigation",
+		"contactsLabel": "Contacts",
+		"addressLabel": "Location",
+		"hoursLabel": "Hours",
+		"phoneLabel": "Phone",
+		"emailLabel": "Email",
+		"copyright": "© 2026 Accounting Services · Volkovysk",
+		"legal": "Practice informational website · Legal entity & TIN/UNP populated on handoff",
+		"creditProjectPrefix": "Part of",
+		"creditProject": "Digital Belarus",
+		"creditAuthor": "Daniel Kuzmin",
+		"creditSource": "Source code"
+	}
+}
