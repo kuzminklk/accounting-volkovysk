@@ -1,0 +1,98 @@
+/* ==========================================================================
+   Signal Ledger Design System — Yellow & Black Architectural Tokens
+   Inspired by the vivid yellow-and-black "БУХГАЛТЕРСКИЕ УСЛУГИ" signboard
+   in Volkovysk: strong, solid, high-contrast, dynamic.
+   ========================================================================== */
+
+:root {
+	/* Brand signal core (invariant across themes) */
+	--yellow: #ffd100;
+	--yellow-bright: #ffe14d;
+	--yellow-deep: #deb500;
+	--yellow-soft: #fff4b3;
+	--black: #0b0b0c;
+	--charcoal: #141417;
+	--charcoal-2: #1d1d22;
+	--graphite: #2b2b32;
+	--paper: #f6f3ea;
+	--white: #ffffff;
+
+	/* Semantic surfaces — Signal Daylight (light mode default) */
+	--bg: #f6f3ea;
+	--bg-alt: #ffffff;
+	--bg-subtle: #ebe6d7;
+	--bg-invert: #0b0b0c;
+	--bg-invert-alt: #16161a;
+
+	/* Semantic foregrounds */
+	--fg: #0b0b0c;
+	--fg-muted: #45433c;
+	--fg-faint: #6c685d;
+	--fg-on-invert: #f6f3ea;
+	--fg-on-invert-muted: #bdb8aa;
+	--fg-on-yellow: #0b0b0c;
+	--accent: #ffd100;
+	--accent-text: #856100;
+	--accent-bg: #fff4b3;
+
+	/* Structural borders & architectural drop blocks */
+	--border-strong: #0b0b0c;
+	--border: rgba(11, 11, 12, 0.2);
+	--border-subtle: rgba(11, 11, 12, 0.1);
+	--border-on-invert: rgba(246, 243, 234, 0.18);
+	--shadow-color: #0b0b0c;
+	--shadow-sm: 3px 3px 0 var(--shadow-color);
+	--shadow-md: 5px 5px 0 var(--shadow-color);
+	--shadow-lg: 8px 8px 0 var(--shadow-color);
+	--shadow-yellow: 6px 6px 0 var(--yellow);
+
+	/* Typography scale */
+	--text-hero: clamp(3rem, 7.2vw, 6.25rem);
+	--text-h1: clamp(2.4rem, 5vw, 4.25rem);
+	--text-h2: clamp(1.85rem, 3.4vw, 3rem);
+	--text-h3: clamp(1.3rem, 1.9vw, 1.65rem);
+	--text-lead: clamp(1.0625rem, 1.35vw, 1.25rem);
+	--text-body: 1rem;
+	--text-small: 0.9rem;
+	--text-xs: 0.78rem;
+
+	/* Layout rhythm */
+	--container: 1240px;
+	--gutter: clamp(1rem, 3.2vw, 2.5rem);
+	--section-y: clamp(3.75rem, 6.5vw, 6.25rem);
+	--header-h: 74px;
+	--radius: 2px;
+
+	/* Motion */
+	--ease: cubic-bezier(0.22, 1, 0.36, 1);
+	--dur-fast: 140ms;
+	--dur: 240ms;
+	--dur-slow: 460ms;
+}
+
+[data-theme='dark'] {
+	--bg: #0b0b0c;
+	--bg-alt: #141418;
+	--bg-subtle: #1c1c22;
+	--bg-invert: #ffd100;
+	--bg-invert-alt: #f0c400;
+
+	--fg: #f6f3ea;
+	--fg-muted: #b9b5a8;
+	--fg-faint: #8a8679;
+	--fg-on-invert: #0b0b0c;
+	--fg-on-invert-muted: #262520;
+	--accent: #ffd100;
+	--accent-text: #ffd100;
+	--accent-bg: rgba(255, 209, 0, 0.14);
+
+	--border-strong: #ffd100;
+	--border: rgba(246, 243, 234, 0.2);
+	--border-subtle: rgba(246, 243, 234, 0.1);
+	--border-on-invert: rgba(11, 11, 12, 0.25);
+	--shadow-color: #ffd100;
+	--shadow-sm: 3px 3px 0 rgba(255, 209, 0, 0.85);
+	--shadow-md: 5px 5px 0 rgba(255, 209, 0, 0.9);
+	--shadow-lg: 8px 8px 0 var(--yellow);
+	--shadow-yellow: 6px 6px 0 var(--yellow);
+}

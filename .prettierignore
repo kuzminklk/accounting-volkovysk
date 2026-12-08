@@ -1,0 +1,6 @@
+.next
+.next-*
+node_modules
+pnpm-lock.yaml
+public/og
+next-env.d.ts
