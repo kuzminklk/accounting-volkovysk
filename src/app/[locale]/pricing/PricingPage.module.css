@@ -1,0 +1,171 @@
+.plansGrid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 1.25rem;
+}
+
+.planCard {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	padding: 1.5rem 1.25rem;
+	background: var(--bg);
+	border: 2px solid var(--border-strong);
+	box-shadow: var(--shadow-sm);
+}
+
+.planPopular {
+	background: var(--black);
+	color: var(--paper);
+	border-color: var(--yellow);
+	box-shadow: 7px 7px 0 var(--yellow);
+}
+
+.planHead {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0.55rem;
+}
+
+.planName {
+	font-size: 1.35rem;
+}
+
+.priceRow {
+	display: flex;
+	align-items: baseline;
+	gap: 0.45rem;
+	padding-block: 0.85rem;
+	border-top: 2px solid var(--border-strong);
+	border-bottom: 2px solid var(--border-strong);
+}
+
+.planPopular .priceRow {
+	border-color: rgba(255, 209, 0, 0.35);
+}
+
+.planPrice {
+	font-size: 1.85rem;
+	color: var(--accent-text);
+}
+
+.planPopular .planPrice {
+	color: var(--yellow);
+}
+
+.planPeriod {
+	font-size: 0.8rem;
+	color: var(--fg-muted);
+}
+
+.planPopular .planPeriod {
+	color: #bcb8aa;
+}
+
+.planDesc {
+	font-size: 0.9rem;
+	color: var(--fg-muted);
+}
+
+.planPopular .planDesc {
+	color: #d1cdc0;
+}
+
+.features {
+	list-style: none;
+	flex: 1 0 auto;
+	display: flex;
+	flex-direction: column;
+	gap: 0.55rem;
+	font-size: 0.88rem;
+}
+
+.features li {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.5rem;
+}
+
+.check {
+	flex-shrink: 0;
+	margin-top: 0.2rem;
+	color: var(--accent-text);
+}
+
+.planPopular .check {
+	color: var(--yellow);
+}
+
+.planFoot {
+	padding-top: 0.5rem;
+}
+
+.planBtn {
+	width: 100%;
+}
+
+.calcHead {
+	display: flex;
+	flex-direction: column;
+	gap: 0.65rem;
+	margin-bottom: 2.25rem;
+}
+
+.calcTitle {
+	font-size: var(--text-h2);
+}
+
+.calcSub {
+	color: var(--fg-muted);
+	max-width: 60ch;
+}
+
+.guaranteesTitle {
+	font-size: var(--text-h2);
+	color: var(--paper);
+	margin: 0.7rem 0 2rem;
+}
+
+.guaranteesList {
+	list-style: none;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.1rem;
+}
+
+.guaranteeItem {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.9rem;
+	padding: 1.25rem;
+	background: var(--charcoal);
+	border: 2px solid rgba(255, 209, 0, 0.35);
+	font-size: 0.96rem;
+	color: var(--paper);
+}
+
+.gNum {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0.2rem 0.45rem;
+	background: var(--yellow);
+	color: var(--black);
+	font-size: 0.76rem;
+	font-weight: 700;
+	flex-shrink: 0;
+}
+
+@media (max-width: 1120px) {
+	.plansGrid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 640px) {
+	.plansGrid,
+	.guaranteesList {
+		grid-template-columns: 1fr;
+	}
+}

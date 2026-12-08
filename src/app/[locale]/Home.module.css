@@ -1,0 +1,276 @@
+.sectionHead {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.splitHead {
+	display: grid;
+	grid-template-columns: 1.15fr 0.85fr;
+	gap: 1.5rem 2.5rem;
+	align-items: end;
+	margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.sectionTitle {
+	font-size: var(--text-h2);
+	color: var(--fg);
+	margin-top: 0.45rem;
+	max-width: 24ch;
+}
+
+.sectionTitleDark {
+	font-size: var(--text-h2);
+	color: var(--paper);
+	max-width: 24ch;
+}
+
+.sectionSubtitle {
+	font-size: 1.02rem;
+	color: var(--fg-muted);
+	max-width: 48ch;
+}
+
+/* Pillars */
+.pillarsGrid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 1.25rem;
+}
+
+.pillarCard {
+	height: 100%;
+	padding: 1.5rem 1.25rem;
+	background: var(--bg-alt);
+	border: 2px solid var(--border-strong);
+	box-shadow: var(--shadow-md);
+	display: flex;
+	flex-direction: column;
+	gap: 0.7rem;
+	transition:
+		transform var(--dur-fast) var(--ease),
+		box-shadow var(--dur-fast) var(--ease);
+}
+
+.pillarCard:hover {
+	transform: translate(-2px, -2px);
+	box-shadow: var(--shadow-lg);
+}
+
+.pillarMetric {
+	display: inline-block;
+	align-self: flex-start;
+	padding: 0.25rem 0.65rem;
+	background: var(--yellow);
+	color: var(--black);
+	border: 2px solid var(--black);
+	font-size: clamp(1.75rem, 2.6vw, 2.35rem);
+	line-height: 1.05;
+}
+
+.pillarLabel {
+	font-size: 1.2rem;
+	color: var(--fg);
+	margin-top: 0.25rem;
+}
+
+.pillarText {
+	font-size: 0.92rem;
+	color: var(--fg-muted);
+}
+
+/* Services */
+.servicesGrid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 1.4rem;
+}
+
+.serviceCard {
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 0.95rem;
+	padding: 1.4rem 1.3rem;
+	background: var(--bg);
+	border: 2px solid var(--border-strong);
+	box-shadow: var(--shadow-sm);
+	transition:
+		transform var(--dur-fast) var(--ease),
+		box-shadow var(--dur-fast) var(--ease);
+}
+
+.serviceCard:hover {
+	transform: translate(-2px, -2px);
+	box-shadow: var(--shadow-md);
+}
+
+.serviceTop {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+	padding-bottom: 0.75rem;
+	border-bottom: 2px solid var(--border-strong);
+}
+
+.serviceCode {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 30px;
+	background: var(--black);
+	color: var(--yellow);
+	font-size: 0.85rem;
+	font-weight: 700;
+}
+
+[data-theme='dark'] .serviceCode {
+	background: var(--yellow);
+	color: var(--black);
+}
+
+.servicePrice {
+	font-size: 0.82rem;
+	font-weight: 700;
+	color: var(--accent-text);
+}
+
+.serviceTitle {
+	font-size: 1.35rem;
+	color: var(--fg);
+}
+
+.serviceSummary {
+	font-size: 0.93rem;
+	color: var(--fg-muted);
+	flex: 1 0 auto;
+}
+
+.serviceTags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+}
+
+.serviceLink {
+	display: inline-flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-top: 0.85rem;
+	margin-top: 0.25rem;
+	border-top: 1px solid var(--border);
+	font-family: var(--font-display), sans-serif;
+	font-size: 0.92rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--fg);
+	transition: color var(--dur-fast) var(--ease);
+}
+
+.serviceLink:hover {
+	color: var(--accent-text);
+}
+
+.centerAction {
+	margin-top: 2.25rem;
+	display: flex;
+	justify-content: center;
+}
+
+/* Process steps */
+.processGrid {
+	list-style: none;
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 1.25rem;
+}
+
+.stepCard {
+	height: 100%;
+	padding: 1.5rem 1.25rem;
+	background: var(--charcoal);
+	border: 2px solid rgba(255, 209, 0, 0.45);
+	box-shadow: 5px 5px 0 rgba(255, 209, 0, 0.22);
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+}
+
+.stepNum {
+	font-size: 2.75rem;
+	line-height: 1;
+	color: var(--yellow);
+}
+
+.stepTitle {
+	font-size: 1.3rem;
+	color: var(--paper);
+}
+
+.stepText {
+	font-size: 0.92rem;
+	color: #cbc7ba;
+}
+
+/* Sectors */
+.sectorsGrid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.4rem;
+}
+
+.sectorCard {
+	height: 100%;
+	padding: 1.6rem 1.5rem;
+	background: var(--bg);
+	border: 2px solid var(--border-strong);
+	box-shadow: var(--shadow-sm);
+	display: flex;
+	flex-direction: column;
+	gap: 0.7rem;
+}
+
+.sectorCode {
+	align-self: flex-start;
+	padding: 0.2rem 0.55rem;
+	background: var(--yellow);
+	color: var(--black);
+	border: 1.5px solid var(--black);
+	font-size: 0.76rem;
+	font-weight: 700;
+}
+
+.sectorTitle {
+	font-size: 1.4rem;
+	color: var(--fg);
+}
+
+.sectorText {
+	font-size: 0.95rem;
+	color: var(--fg-muted);
+}
+
+@media (max-width: 1080px) {
+	.pillarsGrid,
+	.processGrid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.servicesGrid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 720px) {
+	.splitHead,
+	.pillarsGrid,
+	.servicesGrid,
+	.processGrid,
+	.sectorsGrid {
+		grid-template-columns: 1fr;
+	}
+}

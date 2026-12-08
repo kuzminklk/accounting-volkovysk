@@ -1,0 +1,188 @@
+.footer {
+	background-color: var(--black);
+	color: var(--paper);
+}
+
+.inner {
+	padding-block: clamp(3rem, 5vw, 4.5rem) 2.25rem;
+}
+
+.top {
+	display: grid;
+	grid-template-columns: 1.35fr 0.9fr;
+	gap: 2.5rem;
+	padding-bottom: 2.5rem;
+	border-bottom: 1px solid rgba(246, 243, 234, 0.16);
+}
+
+.brandCol {
+	display: flex;
+	flex-direction: column;
+	gap: 1.15rem;
+}
+
+.about {
+	color: #d0ccc0;
+	max-width: 54ch;
+	font-size: 0.98rem;
+}
+
+.demoNote {
+	font-family: var(--font-mono), monospace;
+	font-size: 0.76rem;
+	line-height: 1.5;
+	color: var(--yellow);
+	padding: 0.65rem 0.85rem;
+	border: 1px solid rgba(255, 209, 0, 0.35);
+	background: rgba(255, 209, 0, 0.06);
+	max-width: 60ch;
+}
+
+.ctaBox {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	justify-content: center;
+	gap: 0.85rem;
+	padding: 1.5rem;
+	background: var(--charcoal);
+	border: 2px solid var(--yellow);
+}
+
+.hoursLine {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	font-size: 0.78rem;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--yellow);
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: 0.8fr 1.2fr;
+	gap: 2.5rem;
+	padding-block: 2.5rem;
+	border-bottom: 1px solid rgba(246, 243, 234, 0.16);
+}
+
+.column {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.colTitle {
+	font-size: 0.76rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--yellow);
+}
+
+.navList {
+	list-style: none;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.65rem 1.25rem;
+}
+
+.navLink {
+	display: inline-block;
+	font-family: var(--font-display), sans-serif;
+	font-size: 1.05rem;
+	font-weight: 500;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: var(--paper);
+	transition: color var(--dur-fast) var(--ease);
+}
+
+.navLink:hover {
+	color: var(--yellow);
+}
+
+.contactList {
+	display: flex;
+	flex-direction: column;
+	gap: 0.85rem;
+}
+
+.contactRow {
+	display: grid;
+	grid-template-columns: 110px 1fr;
+	gap: 0.75rem;
+	align-items: baseline;
+	font-size: 0.94rem;
+}
+
+.contactRow dt {
+	font-size: 0.72rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: #9e998c;
+}
+
+.contactRow dd {
+	color: var(--paper);
+}
+
+.inlineLink {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.45rem;
+	color: var(--paper);
+	transition: color var(--dur-fast) var(--ease);
+}
+
+.inlineLink:hover {
+	color: var(--yellow);
+}
+
+.bottom {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0.5rem 1.5rem;
+	padding-top: 1.5rem;
+	font-size: 0.85rem;
+	color: #9e998c;
+}
+
+.credit {
+	margin-top: 1.15rem;
+	padding-top: 1.15rem;
+	border-top: 1px solid rgba(246, 243, 234, 0.1);
+	font-family: var(--font-mono), monospace;
+	font-size: 0.78rem;
+	color: #b7b3a6;
+}
+
+.credit a {
+	color: var(--yellow);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.credit a:hover {
+	color: var(--yellow-bright);
+}
+
+.sep {
+	margin-inline: 0.5rem;
+	color: #6f6c62;
+}
+
+@media (max-width: 860px) {
+	.top,
+	.grid {
+		grid-template-columns: 1fr;
+	}
+
+	.contactRow {
+		grid-template-columns: 1fr;
+		gap: 0.2rem;
+	}
+}

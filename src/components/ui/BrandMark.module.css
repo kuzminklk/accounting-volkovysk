@@ -1,0 +1,88 @@
+.wrap {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.7rem;
+	min-width: 0;
+}
+
+.plaque {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 3px;
+	width: 36px;
+	height: 36px;
+	padding: 6px;
+	background: var(--yellow);
+	border: 2px solid var(--black);
+	box-shadow: 3px 3px 0 var(--shadow-color);
+	flex-shrink: 0;
+}
+
+.onDark .plaque {
+	border-color: var(--yellow);
+	box-shadow: 3px 3px 0 rgba(255, 209, 0, 0.35);
+}
+
+.bar,
+.barShort {
+	display: block;
+	height: 4px;
+	background: var(--black);
+}
+
+.bar {
+	width: 100%;
+}
+
+.barShort {
+	width: 66%;
+}
+
+.text {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	gap: 2px;
+}
+
+.title {
+	font-family: var(--font-display), sans-serif;
+	font-size: 1.05rem;
+	font-weight: 700;
+	line-height: 1.05;
+	letter-spacing: 0.03em;
+	text-transform: uppercase;
+	color: var(--fg);
+	white-space: nowrap;
+}
+
+.onDark .title {
+	color: var(--paper);
+}
+
+.city {
+	font-family: var(--font-mono), monospace;
+	font-size: 0.68rem;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--fg-muted);
+	white-space: nowrap;
+}
+
+.onDark .city {
+	color: var(--yellow);
+}
+
+@media (max-width: 460px) {
+	.title {
+		font-size: 0.9rem;
+	}
+
+	.plaque {
+		width: 32px;
+		height: 32px;
+		padding: 5px;
+	}
+}

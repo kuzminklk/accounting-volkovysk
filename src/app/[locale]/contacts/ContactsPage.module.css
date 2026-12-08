@@ -1,0 +1,117 @@
+.layout {
+	display: grid;
+	grid-template-columns: minmax(300px, 0.88fr) minmax(0, 1.25fr);
+	gap: 2rem;
+	align-items: start;
+}
+
+.officeCard {
+	background: var(--black);
+	color: var(--paper);
+	border: 2px solid var(--yellow);
+	box-shadow: 7px 7px 0 var(--yellow);
+	display: flex;
+	flex-direction: column;
+}
+
+.cardTop {
+	padding: 1.2rem 1.4rem;
+	background: var(--yellow);
+	color: var(--black);
+	border-bottom: 2px solid var(--black);
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+}
+
+.cardTop span {
+	font-size: 0.74rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+}
+
+.cardTitle {
+	font-size: 1.5rem;
+}
+
+.details {
+	padding: 1.4rem;
+	display: flex;
+	flex-direction: column;
+	gap: 1.1rem;
+}
+
+.row {
+	display: flex;
+	flex-direction: column;
+	gap: 0.3rem;
+	padding-bottom: 0.9rem;
+	border-bottom: 1px solid rgba(246, 243, 234, 0.14);
+}
+
+.row:last-child {
+	border-bottom: 0;
+	padding-bottom: 0;
+}
+
+.row dt {
+	font-size: 0.72rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+	color: var(--yellow);
+}
+
+.row dd {
+	font-size: 0.95rem;
+	color: var(--paper);
+}
+
+.subNote {
+	margin-top: 0.25rem;
+	font-size: 0.84rem;
+	color: #b7b3a6;
+}
+
+.iconRow {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.5rem;
+}
+
+.link {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	color: var(--paper);
+	font-weight: 600;
+	transition: color var(--dur-fast) var(--ease);
+}
+
+.link:hover {
+	color: var(--yellow);
+}
+
+.mapActions {
+	padding: 0 1.4rem 1.4rem;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+}
+
+.demoNotice {
+	margin: 0 1.4rem 1.4rem;
+	padding: 0.75rem 0.9rem;
+	border: 1px solid rgba(255, 209, 0, 0.35);
+	background: rgba(255, 209, 0, 0.07);
+	font-family: var(--font-mono), monospace;
+	font-size: 0.76rem;
+	line-height: 1.5;
+	color: var(--yellow);
+}
+
+@media (max-width: 960px) {
+	.layout {
+		grid-template-columns: 1fr;
+	}
+}

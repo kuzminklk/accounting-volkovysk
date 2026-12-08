@@ -1,0 +1,308 @@
+.wrap {
+	display: grid;
+	grid-template-columns: minmax(0, 1.35fr) minmax(310px, 0.9fr);
+	gap: 2rem;
+	align-items: start;
+}
+
+.controls {
+	display: flex;
+	flex-direction: column;
+	gap: 1.75rem;
+	padding: clamp(1.25rem, 2.5vw, 2rem);
+	background: var(--bg-alt);
+	border: 2px solid var(--border-strong);
+	box-shadow: var(--shadow-md);
+}
+
+.group {
+	border: 0;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 0.85rem;
+}
+
+.disabledGroup {
+	opacity: 0.45;
+}
+
+.legend {
+	font-size: 0.78rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--fg);
+	margin-bottom: 0.15rem;
+}
+
+.optionGrid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.65rem;
+}
+
+.choiceBtn {
+	padding: 0.85rem 0.9rem;
+	background: var(--bg);
+	color: var(--fg);
+	border: 2px solid var(--border-strong);
+	font-weight: 600;
+	font-size: 0.94rem;
+	text-align: left;
+	transition:
+		background-color var(--dur-fast) var(--ease),
+		color var(--dur-fast) var(--ease),
+		transform var(--dur-fast) var(--ease),
+		box-shadow var(--dur-fast) var(--ease);
+}
+
+.choiceBtn:hover:not(:disabled) {
+	background: var(--bg-subtle);
+	transform: translate(-1px, -1px);
+}
+
+.choiceActive {
+	background: var(--yellow) !important;
+	color: var(--black) !important;
+	border-color: var(--black) !important;
+	box-shadow: 3px 3px 0 var(--shadow-color);
+}
+
+.rangeHead {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+.rangeBadge {
+	padding: 0.25rem 0.65rem;
+	background: var(--black);
+	color: var(--yellow);
+	font-size: 0.86rem;
+	font-weight: 700;
+}
+
+[data-theme='dark'] .rangeBadge {
+	background: var(--yellow);
+	color: var(--black);
+}
+
+.slider {
+	width: 100%;
+	height: 10px;
+	appearance: none;
+	background: var(--black);
+	border: 1.5px solid var(--border-strong);
+	cursor: pointer;
+}
+
+.slider::-webkit-slider-thumb {
+	appearance: none;
+	width: 24px;
+	height: 24px;
+	background: var(--yellow);
+	border: 2.5px solid var(--black);
+	cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+	width: 24px;
+	height: 24px;
+	border-radius: 0;
+	background: var(--yellow);
+	border: 2.5px solid var(--black);
+	cursor: pointer;
+}
+
+.rangeMarks {
+	display: flex;
+	justify-content: space-between;
+	font-size: 0.72rem;
+	color: var(--fg-faint);
+}
+
+.addonGrid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.65rem;
+}
+
+.addonBtn {
+	display: flex;
+	align-items: center;
+	gap: 0.65rem;
+	padding: 0.8rem 0.9rem;
+	background: var(--bg);
+	color: var(--fg);
+	border: 2px solid var(--border-strong);
+	text-align: left;
+	font-size: 0.9rem;
+	font-weight: 500;
+	transition:
+		background-color var(--dur-fast) var(--ease),
+		transform var(--dur-fast) var(--ease);
+}
+
+.addonBtn:hover:not(:disabled) {
+	background: var(--bg-subtle);
+}
+
+.addonActive {
+	background: var(--accent-bg) !important;
+	border-color: var(--border-strong);
+	box-shadow: 3px 3px 0 var(--shadow-color);
+}
+
+.disabledBtn {
+	opacity: 0.45;
+	cursor: not-allowed;
+}
+
+.checkBox {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 20px;
+	height: 20px;
+	border: 2px solid var(--border-strong);
+	background: var(--bg-alt);
+	flex-shrink: 0;
+}
+
+.addonActive .checkBox {
+	background: var(--yellow);
+	border-color: var(--black);
+	color: var(--black);
+}
+
+/* Sticky dark receipt card */
+.receipt {
+	position: sticky;
+	top: calc(var(--header-h) + 1.25rem);
+	background: var(--black);
+	color: var(--paper);
+	border: 2px solid var(--yellow);
+	box-shadow: 7px 7px 0 var(--yellow);
+	display: flex;
+	flex-direction: column;
+}
+
+.receiptTop {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem;
+	padding: 1rem 1.25rem;
+	border-bottom: 1px solid rgba(255, 209, 0, 0.25);
+	font-size: 0.74rem;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+	color: var(--yellow);
+}
+
+.priceBlock {
+	padding: 1.5rem 1.25rem;
+	background: var(--charcoal);
+	border-bottom: 2px solid var(--yellow);
+}
+
+.priceLabel {
+	font-size: 0.75rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: #b7b3a4;
+	margin-bottom: 0.4rem;
+}
+
+.priceValue {
+	font-size: clamp(2rem, 3.2vw, 2.75rem);
+	color: var(--yellow);
+	line-height: 1.08;
+}
+
+.pricePeriod {
+	font-size: 0.8rem;
+	color: #c8c4b6;
+	margin-top: 0.3rem;
+}
+
+.oneTimeBlock {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding: 0.85rem 1.25rem;
+	background: rgba(255, 209, 0, 0.12);
+	border-bottom: 1px solid rgba(255, 209, 0, 0.25);
+	font-size: 0.88rem;
+	color: var(--yellow);
+}
+
+.zeroNote {
+	padding: 1.15rem 1.25rem;
+	font-size: 0.9rem;
+	color: #d2cec0;
+	border-bottom: 1px solid rgba(255, 209, 0, 0.2);
+}
+
+.breakdown {
+	padding: 1.15rem 1.25rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.7rem;
+	border-bottom: 1px solid rgba(255, 209, 0, 0.2);
+}
+
+.breakdownRow {
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+	font-size: 0.88rem;
+}
+
+.breakdownRow dt {
+	color: #bdb9ac;
+}
+
+.breakdownRow dd {
+	color: var(--paper);
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.receiptFooter {
+	padding: 1.25rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.85rem;
+}
+
+.transferBtn {
+	width: 100%;
+}
+
+.disclaimer {
+	font-size: 0.78rem;
+	line-height: 1.45;
+	color: #a6a194;
+}
+
+@media (max-width: 960px) {
+	.wrap {
+		grid-template-columns: 1fr;
+	}
+
+	.receipt {
+		position: static;
+	}
+}
+
+@media (max-width: 560px) {
+	.optionGrid,
+	.addonGrid {
+		grid-template-columns: 1fr;
+	}
+}

@@ -1,0 +1,95 @@
+.storyGrid {
+	display: grid;
+	grid-template-columns: 0.9fr 1.15fr;
+	gap: 2.5rem;
+	align-items: start;
+}
+
+.storyTitle {
+	font-size: var(--text-h2);
+	max-width: 18ch;
+}
+
+.storyBody {
+	display: flex;
+	flex-direction: column;
+	gap: 1.15rem;
+	font-size: 1.04rem;
+	color: var(--fg-muted);
+}
+
+.head {
+	display: flex;
+	flex-direction: column;
+	gap: 0.65rem;
+	margin-bottom: 2.25rem;
+}
+
+.sectionTitle {
+	font-size: var(--text-h2);
+}
+
+.principlesGrid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.4rem;
+}
+
+.principleCard {
+	padding: 1.6rem 1.5rem;
+	background: var(--bg-alt);
+	border: 2px solid var(--border-strong);
+	box-shadow: var(--shadow-md);
+	display: flex;
+	flex-direction: column;
+	gap: 0.7rem;
+}
+
+.num {
+	display: inline-block;
+	align-self: flex-start;
+	padding: 0.15rem 0.55rem;
+	background: var(--yellow);
+	color: var(--black);
+	border: 2px solid var(--black);
+	font-size: 1.35rem;
+}
+
+.cardTitle {
+	font-size: 1.35rem;
+}
+
+.cardText {
+	font-size: 0.95rem;
+	color: var(--fg-muted);
+}
+
+.handoffBox {
+	margin-top: 2.75rem;
+	padding: 1.75rem;
+	background: var(--black);
+	color: var(--paper);
+	border: 2px solid var(--yellow);
+	box-shadow: 7px 7px 0 var(--yellow);
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0.85rem;
+}
+
+.handoffTitle {
+	font-size: 1.55rem;
+	color: var(--paper);
+}
+
+.handoffText {
+	color: #d2cec0;
+	max-width: 72ch;
+}
+
+@media (max-width: 820px) {
+	.storyGrid,
+	.principlesGrid {
+		grid-template-columns: 1fr;
+	}
+}

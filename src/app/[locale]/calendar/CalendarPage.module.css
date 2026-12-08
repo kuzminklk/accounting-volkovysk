@@ -1,0 +1,22 @@
+.noteBox {
+	margin-top: 2.5rem;
+	padding: 1.5rem;
+	background: var(--black);
+	color: var(--paper);
+	border: 2px solid var(--yellow);
+	box-shadow: 6px 6px 0 var(--yellow);
+	display: flex;
+	flex-direction: column;
+	gap: 0.65rem;
+}
+
+.noteTitle {
+	font-size: 1.3rem;
+	color: var(--yellow);
+}
+
+.noteText {
+	font-size: 0.94rem;
+	color: #d3cfc2;
+	max-width: 78ch;
+}
