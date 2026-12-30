@@ -16,7 +16,7 @@ function resolveSiteUrl(): string {
 export const site = {
 	name: 'Бухгалтерские услуги · Волковыск',
 	url: resolveSiteUrl(),
-	digitalBelarus: 'https://digital-belarus.vercel.app/',
+	digitalBelarus: 'https://digital-belarus.by/',
 	authorUrl: 'https://kuzminklk.vercel.app/about',
 	sourceCode: 'https://github.com/kuzminklk/accounting-volkovysk',
 	ogImageWidth: 1200,

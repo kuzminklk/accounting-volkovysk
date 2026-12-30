@@ -165,7 +165,7 @@ All user-facing copy is Russian, Belarusian, and English; code, comments, commit
 
 ## Credits
 
-Built as part of the **Digital Belarus** studio project («Цифровая Беларусь» / «Цыфровая Беларусь» / Digital Belarus — <https://digital-belarus.vercel.app/>) authored by **Daniel Kuzmin** (<https://kuzminklk.vercel.app/about>). Typefaces: `Oswald`, `Golos Text`, and `JetBrains Mono` (SIL Open Font License), served via `next/font/google`. Visual direction inspired by the yellow-and-black «БУХГАЛТЕРСКИЕ УСЛУГИ» storefront signboard in Volkovysk, Belarus.
+Built as part of the **Digital Belarus** studio project («Цифровая Беларусь» / «Цыфровая Беларусь» / Digital Belarus — <https://digital-belarus.by/>) authored by **Daniel Kuzmin** (<https://kuzminklk.vercel.app/about>). Typefaces: `Oswald`, `Golos Text`, and `JetBrains Mono` (SIL Open Font License), served via `next/font/google`. Visual direction inspired by the yellow-and-black «БУХГАЛТЕРСКИЕ УСЛУГИ» storefront signboard in Volkovysk, Belarus.
 
 ## License
 
